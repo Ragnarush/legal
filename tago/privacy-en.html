@@ -11,7 +11,7 @@
   <main>
     <a class="back" href="../index.html">&larr; Back to Legal</a>
     <h1>TAGO Privacy Policy</h1>
-    <p class="subtitle">Last updated: November 23, 2026</p>
+    <p class="subtitle">Last updated: November 28, 2026</p>
     <p><a href="privacy.html" hreflang="fr-CA" lang="fr-CA">Version française</a>. The French version prevails in case of discrepancy.</p>
 
     <p>TAGO is a mobile app for self-employed workers in Canada. It brings together a tax and deductions calculator, time tracking by geographic zone, expense receipt management and invoicing. This policy explains what data the app processes, what stays on your device, what leaves it, and how to exercise your rights.</p>
@@ -20,7 +20,7 @@
     <p>TAGO is developed and operated by an individual (Ragnarush), in Quebec. There is no TAGO user account, no TAGO server and no syncing of your data to us. Backup to a cloud storage space, described in section 4, is optional and goes to <em>your</em> account, as an already encrypted file. For any question, write to us at the address at the bottom of this page.</p>
 
     <h2>2. Principle: your data stays on your device</h2>
-    <p>By default, TAGO works entirely offline. The information you enter or generate is sent neither to TAGO nor to any third party, except in the five limited cases described in section 4. These stay on your device only:</p>
+    <p>By default, TAGO works entirely offline. The information you enter or generate is sent neither to TAGO nor to any third party, except in the six limited cases described in section 4. These stay on your device only:</p>
     <ul>
       <li>your business profile and your payment instructions (for example an account number or an Interac email), your client registry, your catalogue of products and services, your invoices, quotes and payments received, your income received without an invoice (source and amount);</li>
       <li>your supplier registry and your purchase orders;</li>
@@ -36,7 +36,7 @@
     <p>The menu's Backup feature writes a backup file encrypted with a passphrase you set: when you ask, and every day once you create your passphrase, plus a light copy every hour (the database and the receipt photos added since the last full copy), into the phone's Documents/TAGO folder or another folder you choose. That folder is shared (a file manager or a connected computer sees the file's name, size and date), but its content is unreadable without your passphrase. This file stays on your device or on the storage space you designate; it is never sent to a TAGO server. It contains neither the state of your TAGO Pro purchase nor your email-sending API key. It leaves the device only if you yourself turn on backup to your cloud storage (section 4, fourth case); it then leaves <strong>already encrypted</strong>, unreadable without your passphrase.</p>
 
     <h2>4. Data that leaves the device</h2>
-    <p>Five cases, and five only:</p>
+    <p>Six cases, and six only:</p>
     <table>
       <tr><th>Case</th><th>What is sent</th><th>To whom, and why</th></tr>
       <tr>
@@ -64,6 +64,11 @@
         <td>Device model and version, app name and version, device identifier, response time, call configuration, event type (initialization, recognition, purchase) and error codes. Billing adds your TAGO Pro purchase. <strong>The content processed is never part of it</strong>: neither the receipt photo, nor the recognized text, nor your card number, which TAGO never sees anyway.</td>
         <td>Google, on behalf of two components TAGO includes: text recognition for receipts and business cards (ML Kit) and payment for TAGO Pro (Google Play Billing). These components send this on their own, over HTTPS; <strong>Google offers no way to turn it off</strong>, and TAGO does not see it go by. The text recognition component initializes only on the first scan or the first reading of a receipt, an odometer photo or a business card: as long as you do not use these features, it sends nothing; billing sends these metrics on a purchase and when verifying it, which happens every time the app starts.</td>
       </tr>
+      <tr>
+        <td>Address search in the zone editor</td>
+        <td>The address you type in the "Address" field, only when you tap "Search address": nothing leaves while you type. TAGO does not keep the address; only the zone's centre is recorded, on the device, when you save the zone. If it is a client's address, theirs is the one sent: you can always place the centre on the map or paste coordinates instead.</td>
+        <td>Google (Google LLC), an American company, through the location service of the phone's Google Play services, to turn the address into coordinates. Google handles this request under its own <a href="https://policies.google.com/privacy">privacy policy</a>.</td>
+      </tr>
     </table>
     <div class="callout">
       TAGO contains no advertising and no analytics or tracking tool added by TAGO, and never sells, rents or shares your information for commercial purposes. The technical metrics described in the fifth case above come from the built-in Google components, not from a measurement tool TAGO would have added.
@@ -76,7 +81,7 @@
       <li><strong>OpenFreeMap</strong>: provides the map tiles of the Zones screen;</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, France, hosted in the European Union): only if you turn on sending by API;</li>
       <li><strong>Google Drive</strong> or <strong>iCloud</strong>: only if you turn on cloud backup, and only to the account you own. They host an encrypted file whose content they cannot read.</li>
-      <li><strong>Google</strong> (Google LLC): recipient of the technical metrics sent by the ML Kit and Google Play Billing components built into the app, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. These metrics contain nothing you enter or photograph.</li>
+      <li><strong>Google</strong> (Google LLC): recipient of the technical metrics sent by the ML Kit and Google Play Billing components built into the app, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. These metrics contain nothing you enter or photograph. Google is also the recipient of the address you search for in the zone editor (sixth case), only when you tap "Search address".</li>
     </ul>
 
     <h2>6. Data retention</h2>
